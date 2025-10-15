@@ -1,0 +1,60 @@
+{
+  "meta": {
+    "appkey": "902784192",
+    "package": "com.sina.weibolite",
+    "sdk_version": "2.5"
+  },
+  "data": {
+    "mfp": {
+      "meta": {
+        "version": "2",
+        "aid": ""
+      },
+      "ninfo": {
+        "nlif": [],
+        "sysprop": {
+          "ro.build.date.utc": "1688140800",
+          "ro.boot.bootloader": "",
+          "ro.product.name": "venus",
+          "ro.kernel.qemu": "",
+          "ro.boot.baseband": "",
+          "ro.debuggable": "0",
+          "ro.secure": "1",
+          "ro.serialno": "",
+          "ro.product.manufacturer": "Xiaomi",
+          "ro.product.board": "kona",
+          "ro.boot.hardware": "qcom",
+          "ro.build.version.sdk": "31",
+          "ro.build.display.id": "SKQ1.211001.001.V13.0.5.0.SKBCNXM",
+          "ro.product.brand": "Xiaomi",
+          "ro.build.version.release": "12",
+          "ro.product.device": "venus"
+        }
+      },
+      "ainfo": {
+        "os": "Android 12",
+        "cpu": "arm64-v8a",
+        "model": "M2011K2C",
+        "sdcard": "256000000000",
+        "resolution": "1440*3200",
+        "deviceName": "Xiaomi",
+        "connecttype": "wifi",
+        "ua": "Xiaomi-M2011K2C__weibo__2.0__android__android12",
+        "batterymaxcapacity": "4600.0",
+        "batterycurrentcapacity": 4180,
+        "batterycurrentvoltage": 4321,
+        "batterycurrenttemperature": 315,
+        "ext_oaid": "0e739a2249b33fc982b1f4b6c2daa978"
+      }
+    },
+    "oldwm": "",
+    "wm": "1000_0001",
+    "from": "1478195010",
+    "smid": "",
+    "number": "0",
+    "act": "visitor_login",
+    "aid": "",
+    "sub": "",
+    "uat": "0"
+  }
+}
